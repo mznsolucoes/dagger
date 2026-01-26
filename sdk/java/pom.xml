@@ -292,7 +292,7 @@
         <daggerengine.version>0.18.14</daggerengine.version>
         <daggerengine.schema></daggerengine.schema>
 
-        <assertj-core.version>3.27.3</assertj-core.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
         <auto-service.version>1.1.1</auto-service.version>
         <commons-compress.version>1.27.1</commons-compress.version>
         <commons-lang.version>3.17.0</commons-lang.version>
